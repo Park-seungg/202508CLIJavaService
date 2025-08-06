@@ -26,6 +26,7 @@ public class App {
                 }
                 case "write" -> articleController.writeArticle(rq);
                 case "detail" -> articleController.showDetail(rq);
+                // 추가 search case
                 case "search" -> articleController.searchArticles(rq);
             }
         }

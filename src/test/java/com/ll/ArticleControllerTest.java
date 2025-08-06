@@ -9,7 +9,7 @@ public class ArticleControllerTest {
     @Test
     @DisplayName("게시글 상세보기 - 조회수 증가")
     public void t1() {
-        String rs = com.ll.AppTestRunner.run("""
+        String rs = AppTestRunner.run("""
             write
             자바 공부
             자바 텍스트 게시판 만들기
@@ -26,7 +26,7 @@ public class ArticleControllerTest {
     @Test
     @DisplayName("게시글 상세보기 - 여러 번 호출 시 조회수 누적")
     public void t2() {
-        String rs = com.ll.AppTestRunner.run("""
+        String rs = AppTestRunner.run("""
             write
             자바 공부
             자바 텍스트 게시판 만들기
@@ -42,7 +42,7 @@ public class ArticleControllerTest {
     @Test
     @DisplayName("게시글 상세보기 - 존재하지 않는 ID")
     public void t3() {
-        String rs = com.ll.AppTestRunner.run("""
+        String rs = AppTestRunner.run("""
             detail 999
             """);
 
@@ -56,7 +56,7 @@ public class ArticleControllerTest {
     @Test
     @DisplayName("게시글 검색 - 키워드 맞는 게시글 출력")
     public void t4() {
-        String rs = com.ll.AppTestRunner.run("""
+        String rs = AppTestRunner.run("""
             write
             자바 공부
             자바 텍스트 게시판 만들기
@@ -74,7 +74,7 @@ public class ArticleControllerTest {
     @Test
     @DisplayName("게시글 검색 - 키워드 없는 경우 빈 결과")
     public void t5() {
-        String rs = com.ll.AppTestRunner.run("""
+        String rs = AppTestRunner.run("""
             write
             자바 공부
             자바 텍스트 게시판 만들기
@@ -88,7 +88,7 @@ public class ArticleControllerTest {
     @Test
     @DisplayName("게시글 검색 - 빈 키워드 입력 시 에러 메시지")
     public void t6() {
-        String rs = com.ll.AppTestRunner.run("""
+        String rs = AppTestRunner.run("""
             search
             """);
 
