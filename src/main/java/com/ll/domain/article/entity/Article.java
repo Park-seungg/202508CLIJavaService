@@ -10,6 +10,7 @@ public class Article {
     String title;
     String content;
     String regDate;
+    // 추가 완료
     int viewCount = 0;
 
     public Article(String title, String content) {

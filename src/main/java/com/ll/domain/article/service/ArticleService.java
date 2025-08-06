@@ -27,6 +27,7 @@ public class ArticleService {
         return repository.getArticles(keyword);
     }
 
+    // 전체 추가
     public Article getArticleDetail(int id) {
         Article article = repository.getArticleById(id);
         if (article != null) {
